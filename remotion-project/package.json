@@ -1,0 +1,20 @@
+{
+  "name": "remotion-project",
+  "version": "1.0.0",
+  "description": "Programmatic video creation with Remotion",
+  "main": "src/index.ts",
+  "scripts": {
+    "start": "npx remotion studio src/index.ts",
+    "render": "npx remotion render src/index.ts HelloWorld out/video.mp4",
+    "still": "npx remotion still src/index.ts HelloWorld out/still.png"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@remotion/cli": "^4.0.464",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
+    "remotion": "^4.0.464"
+  }
+}
